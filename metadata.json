@@ -1,0 +1,6 @@
+{
+  "name": "LedgerFlow Personal Finance API",
+  "description": "Production-ready Java 21 Spring Boot 3.4 REST API for a Personal Finance Tracker with a 70,000-entry ledger, strict input hygiene, explicit CORS, timing budgets, and interactive API workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

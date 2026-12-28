@@ -1,0 +1,29 @@
+# Node / Vite companion workspace
+node_modules/
+build/
+dist/
+coverage/
+.env*
+!.env.example
+
+# Maven / Java build output
+target/
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
